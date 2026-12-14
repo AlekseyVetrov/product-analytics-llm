@@ -3,6 +3,8 @@ import sys
 
 def validate():
     print("--- Шаг 3: VALIDATE (Quality Gate) ---")
+    # Порог 0.85 выбран эмпирически: для 3B-модели и 5 категорий
+    # это реалистичный минимум; ниже — версия не выпускается.
     THRESHOLD = 0.85
     
     with open("artifacts/eval_results.json", "r", encoding="utf-8") as f:

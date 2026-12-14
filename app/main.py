@@ -30,6 +30,7 @@ def version():
 
 @app.post("/predict", response_model=PredictResponse)
 def predict(req: PredictRequest):
+    # UUID для трассировки запросов в логах
     request_id = str(uuid.uuid4())
     start = time.time()
     try:
