@@ -1,0 +1,5 @@
+logs/
+config/
+plugins/
+dags/__pycache__/
+.env
