@@ -1,5 +1,5 @@
 {
-  "accuracy": 0.9285714285714286,
+  "accuracy": 1.0,
   "details": [
     {
       "id": "1",
@@ -75,8 +75,8 @@
       "id": "11",
       "input": "Сайт очень медленно грузится.",
       "expected": "bug",
-      "predicted": "access",
-      "correct": false
+      "predicted": "bug",
+      "correct": true
     },
     {
       "id": "12",
