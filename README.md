@@ -88,10 +88,8 @@ docker compose exec airflow-apiserver cat /opt/airflow/simple_auth_manager_passw
 DAG `docker_demo_pipeline` — 4 задачи (`prepare → evaluate → validate → publish`), успешный запуск проверен.
 
 ## Результаты оценки
-| Версия | Accuracy | Комментарий |
-|---|---|---|
-| Baseline | 0.86 (12/14) | простой промпт |
-| Candidate | 0.93 (13/14) | few-shot + защита от инъекций |
+Baseline - 0.86 (12/14) (простой промпт)
+Candidate - 0.93 (13/14) (few-shot + защита от инъекций)
 
 **Порог Quality Gate:** 0.85 (обоснование: для 3B-модели и 5 категорий это реалистичный минимум; ниже — версия не выпускается).
 
