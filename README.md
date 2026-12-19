@@ -72,9 +72,11 @@ pytest tests/test_api.py -v
 ```powershell
 docker build -t product-analytics-llm:1.0.0 .
 docker run -d -p 8000:8000 -e USE_FAKE_MODEL=1 --name pa-llm product-analytics-llm:1.0.0
+Start-Sleep -Seconds 5
 curl.exe http://localhost:8000/health
 curl.exe -X POST http://localhost:8000/predict -H "Content-Type: application/json" -d '{\"text\": \"Списали деньги дважды\"}'
-docker stop pa-llm && docker rm pa-llm
+docker stop pa-llm
+docker rm pa-llm
 ```
 
 ### 9. Airflow (Docker)
@@ -142,4 +144,3 @@ product-analytics-llm/
 ├── requirements.txt
 ├── README.md
 └── project_passport.md
-```
